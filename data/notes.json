@@ -1,0 +1,16 @@
+[
+ {"topic": "DNS", "en": "Use DNSSEC validation on recursive resolvers to detect forged answers; it authenticates data, it does not encrypt it.", "ar": "فعّل التحقق DNSSEC على المحللات لاكتشاف الإجابات المزورة؛ فهو يوثّق البيانات ولا يشفّرها."},
+ {"topic": "Passwords", "en": "Generate secrets with a CSPRNG (Python: secrets, not random). Length adds entropy faster than complexity rules.", "ar": "أنشئ الأسرار بمولد آمن تشفيريًا (secrets في Python وليس random). الطول يرفع القوة أسرع من قواعد التعقيد."},
+ {"topic": "Linux", "en": "Prefer SSH keys with a passphrase and disable PasswordAuthentication once keys work.", "ar": "استخدم مفاتيح SSH محمية بعبارة مرور، وعطّل الدخول بكلمة المرور بعد التأكد من عمل المفاتيح."},
+ {"topic": "Web", "en": "A Content-Security-Policy with script-src 'self' blocks most injected inline scripts; avoid 'unsafe-inline' for scripts.", "ar": "سياسة CSP مع script-src 'self' تمنع معظم السكربتات المحقونة؛ تجنب 'unsafe-inline' للسكربتات."},
+ {"topic": "Logs", "en": "Ship logs off-host: an attacker who owns a server can edit local logs.", "ar": "انقل السجلات خارج الخادم؛ فالمهاجم الذي يسيطر على الخادم يستطيع تعديل سجلاته المحلية."},
+ {"topic": "Git", "en": "Run a secret scanner (e.g. gitleaks) in CI; a leaked token stays in history even after the file is deleted.", "ar": "شغّل فاحص أسرار مثل gitleaks في CI؛ فالرمز المسرب يبقى في السجل حتى بعد حذف الملف."},
+ {"topic": "Networking", "en": "RFC 1918 private ranges are 10/8, 172.16/12 and 192.168/16; they must never be routed on the public internet.", "ar": "النطاقات الخاصة RFC 1918 هي 10/8 و172.16/12 و192.168/16، ولا تُوجّه على الإنترنت العام."},
+ {"topic": "AI", "en": "Treat LLM output as untrusted input: validate it before it reaches a shell, SQL query or HTML page.", "ar": "تعامل مع مخرجات النماذج اللغوية كمدخلات غير موثوقة، وتحقق منها قبل تمريرها إلى shell أو SQL أو HTML."},
+ {"topic": "AI Agents", "en": "Give agents least privilege: read-only tools by default and a human approval step for destructive actions.", "ar": "امنح الوكلاء أقل صلاحية: أدوات للقراءة افتراضيًا، وموافقة بشرية قبل أي إجراء مدمر."},
+ {"topic": "Docker", "en": "Run containers as a non-root user and pin image tags or digests for reproducible builds.", "ar": "شغّل الحاويات بمستخدم غير root، وثبّت وسوم الصور أو بصماتها لبناء قابل للتكرار."},
+ {"topic": "TLS", "en": "Automate certificate renewal and monitor expiry; expired certificates are a common self-inflicted outage.", "ar": "أتمت تجديد الشهادات وراقب انتهاءها؛ فالشهادات المنتهية سبب شائع لتعطل ذاتي."},
+ {"topic": "Backups", "en": "Follow 3-2-1 backups and test restores regularly; an untested backup is only a hope.", "ar": "اتبع قاعدة 3-2-1 للنسخ الاحتياطي واختبر الاستعادة دوريًا؛ فالنسخة غير المختبرة مجرد أمل."},
+ {"topic": "Python", "en": "Use subprocess with a list of arguments (no shell=True) to avoid command injection.", "ar": "استخدم subprocess بقائمة وسائط دون shell=True لتجنب حقن الأوامر."},
+ {"topic": "Monitoring", "en": "Alert on symptoms users feel (errors, latency) rather than on every internal metric.", "ar": "نبّه على الأعراض التي يشعر بها المستخدم (الأخطاء وزمن الاستجابة) بدل كل مقياس داخلي."}
+]
